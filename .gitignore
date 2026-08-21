@@ -1,0 +1,10 @@
+# 抓取中间产物，不入库
+raw.html
+img_urls.txt
+real_imgs.txt
+
+# 备份冗余
+x_article.bak.md
+
+# 系统
+.DS_Store
